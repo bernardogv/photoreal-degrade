@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "comfyui": {
+      "command": "node",
+      "args": [
+        "/Users/Starfam99/Projects/mcp/comfyui-mcp/dist/index.js"
+      ],
+      "env": {
+        "COMFYUI_HOST": "http://100.67.234.103:8188",
+        "SPARK_SSH_ALIAS": "spark",
+        "SPARK_COMFYUI_ROOT": "/home/bernardogv/projects/comfyui/ComfyUI",
+        "CIVITAI_API_TOKEN": "${CIVITAI_API_TOKEN}",
+        "HF_TOKEN": "${HF_TOKEN}",
+        "SPARK_COMFYUI_PYTHON": "/home/bernardogv/projects/comfyui/comfyui-env/bin/python",
+        "LLAMASWAP_HOST": "http://100.67.234.103:8089"
+      }
+    }
+  }
+}
